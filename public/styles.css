@@ -1,0 +1,187 @@
+/* ==== ESTILOS GENERALES ==== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  color: #222;
+}
+
+/* ==== HOME (Hero Section) ==== */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #005bea, #00c6fb);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+/* ==== BOTONES DE NAVEGACIÓN ==== */
+.hero-buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+}
+
+/* Botón principal */
+.btn-primary {
+  background: white;
+  color: #005bea;
+}
+
+.btn-primary:hover {
+  background: #e8e8e8;
+}
+
+/* Botón secundario */
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  background: white;
+  border: none;
+  color: #005bea;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero button:hover {
+  background: #e3e3e3;
+}
+
+/* ==== BLOG ==== */
+.blog-container {
+  padding: 50px 20px;
+}
+
+.blog-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.blog-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+}
+
+.blog-card h2 {
+  margin-bottom: 10px;
+}
+
+.blog-card p {
+  color: #555;
+}
+
+.blog-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #005bea;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.blog-card a:hover {
+  text-decoration: underline;
+}
+
+/* ==== CONTACTO ==== */
+.contact-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #7f00ff, #e100ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.contact-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.2);
+}
+
+.contact-card h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.contact-card button {
+  width: 100%;
+  padding: 12px;
+  background: #7f00ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.contact-card button:hover {
+  background: #5b00c7;
+}
